@@ -1,0 +1,16 @@
+name: "Bump Minimum Dependencies"
+description: "Bumps the minimum allowed versions of dependencies for a Python package"
+inputs:
+  python-version:
+    description: "Python version to use."
+    required: false
+    default: "3.14"
+  drop-months:
+    description: "Drop minor releases older than this many months ago."
+    required: false
+    default: 24
+  cooldown-months:
+    description: "Ensure that there is at least one release this many months old, if possible."
+    required: false
+    default: 12
+
